@@ -1,0 +1,1646 @@
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+
+/* ==========================
+   FUNDO PREMIUM
+========================== */
+
+body{
+
+    font-family:'Inter', system-ui, sans-serif;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+
+
+    background:
+
+    radial-gradient(
+        circle at top left,
+        hsl(203, 100%, 77%),
+        transparent 35%
+    ),
+
+    radial-gradient(
+        circle at bottom right,
+        #75cfff,
+        transparent 35%
+    ),
+
+    linear-gradient(
+        135deg,
+        #97e0ff,
+        #a0dfff
+    );
+
+}
+
+
+
+/* ==========================
+   CONTAINER PRINCIPAL
+========================== */
+
+
+.container{
+
+    width:100%;
+
+    max-width:600px;
+
+
+    padding:45px;
+
+
+    background:
+
+    rgba(255,255,255,.88);
+
+
+    backdrop-filter:blur(20px);
+
+
+    border-radius:30px;
+
+
+    border:
+
+    1px solid rgba(255,255,255,.8);
+
+
+    box-shadow:
+
+
+    0 30px 70px rgba(15,23,42,.12);
+
+
+    animation:
+
+    entrada .6s ease,
+
+    flutuar 5s ease-in-out infinite;
+
+}
+
+
+
+/* ==========================
+   ANIMAÇÕES PRINCIPAIS
+========================== */
+
+
+@keyframes entrada{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+@keyframes flutuar{
+
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+
+    50%{
+
+        transform:translateY(-8px);
+
+    }
+
+}
+
+
+
+/* ==========================
+   TITULO
+========================== */
+
+
+.container h2{
+
+
+    text-align:center;
+
+
+    font-size:32px;
+
+
+    font-weight:800;
+
+
+    margin-bottom:35px;
+
+
+    background:
+
+
+    linear-gradient(
+        90deg,
+        #2563eb,
+        #06b6d4
+    );
+
+
+    -webkit-background-clip:text;
+
+
+    color:transparent;
+
+
+}
+
+
+
+/* ==========================
+   PAINEL DE STATUS
+========================== */
+
+
+.painel-status{
+
+
+    display:flex;
+
+
+    gap:15px;
+
+
+    margin-bottom:30px;
+
+
+    flex-wrap:wrap;
+
+
+}
+
+
+
+.status-card{
+
+
+    flex:1;
+
+
+    min-width:150px;
+
+
+    padding:20px;
+
+
+    border-radius:20px;
+
+
+    text-align:center;
+
+
+    background:white;
+
+
+    box-shadow:
+
+
+    0 10px 25px rgba(15,23,42,.08);
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.status-card:hover{
+
+
+    transform:translateY(-6px);
+
+
+    box-shadow:
+
+
+    0 18px 35px rgba(15,23,42,.15);
+
+
+}
+
+
+
+.status-card span{
+
+
+    font-size:28px;
+
+
+}
+
+
+
+.status-card strong{
+
+
+    display:block;
+
+
+    font-size:30px;
+
+
+    margin-top:8px;
+
+
+}
+
+
+
+.status-card p{
+
+
+    font-size:13px;
+
+
+    margin-top:5px;
+
+
+}
+
+
+
+/* CORES DOS STATUS */
+
+
+.status-card.verde{
+
+
+    background:#ecfdf5;
+
+
+    color:#15803d;
+
+
+    border-bottom:5px solid #22c55e;
+
+
+}
+
+
+
+.status-card.amarelo{
+
+
+    background:#fefce8;
+
+
+    color:#a16207;
+
+
+    border-bottom:5px solid #eab308;
+
+
+}
+
+
+
+.status-card.vermelho{
+
+
+    background:#fef2f2;
+
+
+    color:#b91c1c;
+
+
+    border-bottom:5px solid #ef4444;
+
+
+}
+
+
+
+/* ==========================
+   CAMPOS
+========================== */
+
+
+.container input,
+.container select,
+.container textarea{
+
+
+    width:100%;
+
+
+    padding:18px 20px;
+
+
+    margin-bottom:18px;
+
+
+    border-radius:18px;
+
+
+    border:2px solid #e2e8f0;
+
+
+    background:#f8fafc;
+
+
+    color:#0f172a;
+
+
+    font-size:16px;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+input::placeholder,
+textarea::placeholder{
+
+
+    color:#94a3b8;
+
+
+}
+
+
+
+.container input:hover,
+.container select:hover,
+.container textarea:hover{
+
+
+    background:white;
+
+
+    border-color:#93c5fd;
+
+
+}
+
+
+
+.container input:focus,
+.container select:focus,
+.container textarea:focus{
+
+
+    outline:none;
+
+
+    background:white;
+
+
+    border-color:#2563eb;
+
+
+    box-shadow:
+
+
+    0 0 0 6px rgba(37,99,235,.15);
+
+
+    transform:translateY(-2px);
+
+
+}
+
+
+
+.container textarea{
+
+
+    height:130px;
+
+
+    resize:none;
+
+
+}
+
+
+
+/* ==========================
+   BOTÃO PREMIUM
+========================== */
+
+
+.container button{
+
+
+    width:100%;
+
+
+    padding:18px;
+
+
+    border:none;
+
+
+    border-radius:18px;
+
+
+    background:
+
+
+    linear-gradient(
+
+    135deg,
+
+    #2563eb,
+
+    #06b6d4,
+
+    #22c55e
+
+    );
+
+
+    color:white;
+
+
+    font-size:18px;
+
+
+    font-weight:700;
+
+
+    cursor:pointer;
+
+
+    margin-top:15px;
+
+
+    box-shadow:
+
+
+    0 15px 30px rgba(37,99,235,.35);
+
+
+    transition:.3s;
+
+
+    position:relative;
+
+
+    overflow:hidden;
+
+
+}
+
+
+
+.container button:hover{
+
+
+    transform:translateY(-4px);
+
+
+    box-shadow:
+
+
+    0 20px 40px rgba(37,99,235,.45);
+
+
+}
+
+
+
+.container button::after{
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+    top:0;
+
+
+    left:-100%;
+
+
+    width:50%;
+
+
+    height:100%;
+
+
+    background:
+
+
+    linear-gradient(
+
+    90deg,
+
+    transparent,
+
+    rgba(255,255,255,.4),
+
+    transparent
+
+    );
+
+
+    transition:.5s;
+
+
+}
+
+
+
+.container button:hover::after{
+
+
+    left:120%;
+
+
+}
+
+
+
+/* ==========================
+   RESULTADO TRIAGEM
+========================== */
+
+
+#resultado{
+
+
+    display:none;
+
+
+    margin-top:25px;
+
+
+    padding:25px;
+
+
+    border-radius:22px;
+
+
+    text-align:center;
+
+
+    font-size:18px;
+
+
+    font-weight:700;
+
+
+    animation:
+
+
+    aparecer .4s ease;
+
+
+}
+
+
+
+.icone-risco{
+
+
+    font-size:42px;
+
+
+    margin-bottom:10px;
+
+
+}
+
+
+
+.titulo-risco{
+
+
+    font-size:22px;
+
+
+    font-weight:800;
+
+
+    letter-spacing:1px;
+
+
+    margin-bottom:8px;
+
+
+}
+
+
+
+.texto-risco{
+
+
+    font-size:15px;
+
+
+    opacity:.85;
+
+
+}
+
+
+
+/* RESULTADO VERDE */
+
+
+#resultado.verde{
+
+
+    display:block;
+
+
+    background:
+
+
+    linear-gradient(
+
+    135deg,
+
+    #ecfdf5,
+
+    #9efdcc
+
+    );
+
+
+    color:#166534;
+
+
+    border:2px solid #86efac;
+
+
+    box-shadow:
+
+
+    0 15px 30px rgba(22,101,52,.15);
+
+
+}
+
+
+
+/* RESULTADO AMARELO */
+
+
+#resultado.amarelo{
+
+
+    display:block;
+
+
+    background:
+
+
+    linear-gradient(
+
+    135deg,
+
+    #fefce8,
+
+    #fef08a
+
+    );
+
+
+    color:#854d0e;
+
+
+    border:2px solid #fde047;
+
+
+    box-shadow:
+
+
+    0 15px 30px rgba(133,77,14,.15);
+
+
+}
+
+
+
+/* RESULTADO VERMELHO */
+
+
+#resultado.vermelho{
+
+
+    display:block;
+
+
+    background:
+
+
+    linear-gradient(
+
+    135deg,
+
+    #fef2f2,
+
+    #ffb1b1
+
+    );
+
+
+    color:#991b1b;
+
+
+    border:2px solid #f87171;
+
+
+    animation:
+
+
+    aparecer .4s ease,
+
+    alerta 1.5s infinite;
+
+
+}
+
+
+
+#resultado.vermelho .icone-risco{
+
+
+    animation:
+
+    pulsar 1s infinite;
+
+
+}
+
+
+
+/* ==========================
+   ANIMAÇÕES RESULTADO
+========================== */
+
+
+@keyframes aparecer{
+
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.9);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+
+
+@keyframes alerta{
+
+
+    0%{
+
+        box-shadow:
+
+        0 0 0 0 rgba(220,38,38,.45);
+
+    }
+
+
+    70%{
+
+        box-shadow:
+
+        0 0 0 18px rgba(220,38,38,0);
+
+    }
+
+
+    100%{
+
+        box-shadow:
+
+        0 0 0 0 rgba(220,38,38,0);
+
+    }
+
+}
+
+
+
+@keyframes pulsar{
+
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+
+    50%{
+
+        transform:scale(1.15);
+
+    }
+
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+
+
+/* ==========================
+   RESPONSIVO
+========================== */
+
+
+@media(max-width:600px){
+
+
+    body{
+
+        padding:20px;
+
+    }
+
+
+    .container{
+
+
+        padding:30px;
+
+
+    }
+
+
+    .container h2{
+
+
+        font-size:26px;
+
+
+    }
+
+
+    .painel-status{
+
+
+        flex-direction:column;
+
+
+    }
+
+
+}
+
+/* ==========================
+   DETALHES EXTRAS TRIAGEM
+========================== */
+
+
+/* Fundo com efeito hospitalar */
+
+body{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+
+
+body::before{
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+    width:550px;
+
+
+    height:550px;
+
+
+    top:-220px;
+
+
+    left:-200px;
+
+
+    border-radius:50%;
+
+
+    background:
+
+
+    radial-gradient(
+        circle,
+        rgba(14,165,233,.25),
+        transparent 70%
+    );
+
+
+    filter:blur(30px);
+
+
+}
+
+
+
+body::after{
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+    width:500px;
+
+
+    height:500px;
+
+
+    bottom:-200px;
+
+
+    right:-180px;
+
+
+    border-radius:50%;
+
+
+    background:
+
+
+    radial-gradient(
+        circle,
+        rgba(37,99,235,.25),
+        transparent 70%
+    );
+
+
+    filter:blur(30px);
+
+
+}
+
+
+
+/* mantém o formulário acima do fundo */
+
+
+.container{
+
+    position:relative;
+
+    z-index:1;
+
+}
+
+
+
+/* ==========================
+   CABEÇALHO MÉDICO
+========================== */
+
+
+.container h2::before{
+
+
+    content:"🏥";
+
+
+    display:block;
+
+
+    font-size:45px;
+
+
+    margin-bottom:8px;
+
+
+    animation:
+
+
+    hospitalFlutuar 3s infinite ease-in-out;
+
+
+}
+
+
+
+@keyframes hospitalFlutuar{
+
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+
+    50%{
+
+        transform:translateY(-7px);
+
+    }
+
+}
+
+
+
+/* linha abaixo do título */
+
+
+.container h2::after{
+
+
+    content:"";
+
+
+    display:block;
+
+
+    width:90px;
+
+
+    height:4px;
+
+
+    margin:15px auto 0;
+
+
+    border-radius:20px;
+
+
+    background:
+
+
+    linear-gradient(
+        90deg,
+        #2563eb,
+        #06b6d4
+    );
+
+
+}
+
+
+
+/* ==========================
+   STATUS MAIS PROFISSIONAL
+========================== */
+
+
+.status-card{
+
+
+    position:relative;
+
+
+    overflow:hidden;
+
+
+}
+
+
+
+.status-card::before{
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+    width:80px;
+
+
+    height:80px;
+
+
+    right:-20px;
+
+
+    top:-20px;
+
+
+    border-radius:50%;
+
+
+    background:
+
+
+    rgba(255,255,255,.35);
+
+
+}
+
+
+
+/* números maiores */
+
+
+.status-card strong{
+
+
+    font-size:36px;
+
+
+}
+
+
+
+/* ==========================
+   CAMPOS COM ÍCONE VISUAL
+========================== */
+
+
+.container input,
+.container select,
+.container textarea{
+
+
+    box-shadow:
+
+
+    0 8px 20px rgba(15,23,42,.04);
+
+
+}
+
+
+
+/* ==========================
+   BOTÃO TRIAGEM
+========================== */
+
+
+.container button{
+
+
+    background:
+
+
+    linear-gradient(
+        135deg,
+        #2563eb,
+        #0891b2
+    );
+
+
+}
+
+
+
+.container button:hover{
+
+
+    box-shadow:
+
+
+    0 25px 45px rgba(37,99,235,.45);
+
+
+}
+
+
+
+/* ==========================
+   RESULTADO MAIS IMPACTANTE
+========================== */
+
+
+#resultado{
+
+
+    position:relative;
+
+
+    overflow:hidden;
+
+
+}
+
+
+
+#resultado::before{
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+    width:120px;
+
+
+    height:120px;
+
+
+    top:-40px;
+
+
+    right:-40px;
+
+
+    border-radius:50%;
+
+
+    background:
+
+
+    rgba(255,255,255,.25);
+
+
+}
+
+
+
+/* emergência mais chamativa */
+
+
+#resultado.vermelho{
+
+
+    animation:
+
+
+    aparecer .4s ease,
+
+    alerta 1.5s infinite;
+
+
+}
+
+
+
+#resultado.vermelho .titulo-risco{
+
+
+    font-size:26px;
+
+
+}
+
+
+
+/* rodapé do sistema */
+
+
+.container::after{
+
+
+    content:
+
+
+    "🩺 Triagem Inteligente • Sistema Hospitalar";
+
+
+    display:block;
+
+
+    text-align:center;
+
+
+    margin-top:25px;
+
+
+    padding-top:15px;
+
+
+    border-top:
+
+
+    1px solid #e2e8f0;
+
+
+    color:#94a3b8;
+
+
+    font-size:12px;
+
+
+}
+
+/* ==========================
+   MENU HOSPITALAR SUPERIOR
+========================== */
+
+
+.menu-hospital{
+
+
+    position:fixed;
+
+
+    top:25px;
+
+
+    left:50%;
+
+
+    transform:translateX(-50%);
+
+
+    display:flex;
+
+
+    gap:12px;
+
+
+    padding:10px;
+
+
+    background:
+
+
+    rgba(255,255,255,.85);
+
+
+    backdrop-filter:blur(15px);
+
+
+    border-radius:25px;
+
+
+    box-shadow:
+
+
+    0 15px 35px rgba(15,23,42,.15);
+
+
+    z-index:10;
+
+
+}
+
+
+
+/* BOTÕES */
+
+
+.menu-item{
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    gap:8px;
+
+
+    padding:12px 22px;
+
+
+    border-radius:18px;
+
+
+    text-decoration:none;
+
+
+    color:#475569;
+
+
+    font-weight:700;
+
+
+    font-size:14px;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+/* PASSAR O MOUSE */
+
+
+.menu-item:hover{
+
+
+    background:#eff6ff;
+
+
+    color:#2563eb;
+
+
+    transform:translateY(-3px);
+
+
+}
+
+
+
+/* TELA ATUAL */
+
+
+.menu-item.ativo{
+
+    background:
+    linear-gradient(
+        135deg,
+        #2563eb,
+        #06b6d4
+    );
+
+    color:white;
+
+    transform:translateY(-4px);
+
+    box-shadow:
+    0 12px 30px rgba(37,99,235,.45);
+
+    border:2px solid rgba(255,255,255,.8);
+
+}
+
+
+
+/* efeito pressionado */
+
+
+.menu-item.ativo:active{
+
+
+    transform:scale(.95);
+
+
+}
+
+
+
+/* RESPONSIVO */
+
+
+@media(max-width:600px){
+
+
+    .menu-hospital{
+
+
+        width:90%;
+
+
+        justify-content:center;
+
+
+    }
+
+
+    .menu-item span{
+
+
+        display:none;
+
+
+    }
+
+
+    .menu-item{
+
+
+        padding:12px 16px;
+
+
+    }
+
+
+}
+
+.menu-item.ativo::after{
+
+    content:"";
+
+    position:absolute;
+
+    bottom:-6px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:35px;
+
+    height:4px;
+
+    border-radius:10px;
+
+    background:#22c55e;
+
+}
+
+
+.menu-item{
+
+    position:relative;
+
+}
+
+/* ==========================
+   FUNDO PADRÃO HOSPITALAR
+========================== */
+
+body{
+
+    font-family:'Inter', system-ui, sans-serif;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+
+
+    background:
+
+    radial-gradient(
+        circle at top left,
+        rgba(56,189,248,.35),
+        transparent 35%
+    ),
+
+    radial-gradient(
+        circle at bottom right,
+        rgba(37,99,235,.35),
+        transparent 35%
+    ),
+
+    linear-gradient(
+        135deg,
+        #0f172a,
+        #1e3a8a,
+        #0ea5e9
+    );
+
+}

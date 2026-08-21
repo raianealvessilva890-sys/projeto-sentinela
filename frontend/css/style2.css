@@ -1,0 +1,1532 @@
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* ==========================
+   FUNDO PREMIUM
+========================== */
+
+body{
+
+    font-family:'Inter', system-ui, -apple-system, sans-serif;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #0f172a 0%,
+        #1e3a8a 40%,
+        #0ea5e9 100%
+    );
+
+}
+
+
+/* ==========================
+   CARD PRINCIPAL
+========================== */
+
+.container{
+
+    width:100%;
+
+    max-width:700px; /* antes era 600px */
+
+    padding:50px; /* antes era 45px */
+
+
+
+    background:
+
+    linear-gradient(
+        145deg,
+        rgba(255,255,255,.96),
+        rgba(239,246,255,.92)
+    );
+
+
+    backdrop-filter:blur(20px);
+
+
+    border-radius:30px;
+
+
+    border:
+
+    1px solid rgba(255,255,255,.8);
+
+
+    box-shadow:
+
+    0 25px 60px rgba(15,23,42,.18);
+
+
+    text-align:center;
+
+
+    animation:
+
+    entrada .8s ease,
+
+    flutuar 5s ease-in-out infinite;
+
+}
+
+
+
+/* ==========================
+   ANIMAÇÕES CARD
+========================== */
+
+
+@keyframes entrada{
+
+    from{
+
+        opacity:0;
+
+        transform:
+
+        translateY(50px)
+
+        scale(.95);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:
+
+        translateY(0)
+
+        scale(1);
+
+    }
+
+}
+
+
+
+@keyframes flutuar{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+
+    50%{
+
+        transform:translateY(-8px);
+
+    }
+
+}
+
+
+
+/* ==========================
+   LOGO
+========================== */
+
+
+.container img{
+
+    max-width:100px;
+
+    height:auto;
+
+    margin-bottom:16px;
+
+
+    filter:
+
+    drop-shadow(
+
+    0 8px 12px rgba(0,0,0,.12)
+
+    );
+
+
+    animation:
+
+    aparecer .8s ease;
+
+}
+
+
+
+/* ==========================
+   TITULO
+========================== */
+
+
+.container h2{
+
+
+    font-size:28px;
+
+    font-weight:800;
+
+    margin-bottom:8px;
+
+
+    background:
+
+    linear-gradient(
+        90deg,
+        #2563eb,
+        #06b6d4
+    );
+
+
+    -webkit-background-clip:text;
+
+    color:transparent;
+
+
+    letter-spacing:-.5px;
+
+}
+
+
+
+/* ==========================
+   SUBTITULO
+========================== */
+
+
+.container p{
+
+    color:#64748b;
+
+    font-size:14px;
+
+    margin-bottom:32px;
+
+}
+
+
+
+/* ==========================
+   CAMPOS
+========================== */
+
+
+.input-group{
+
+    margin-bottom:20px;
+
+    text-align:left;
+
+}
+
+
+
+.input-group label{
+
+
+    display:block;
+
+
+    font-size:13px;
+
+
+    font-weight:700;
+
+
+    color:#475569;
+
+
+    margin-bottom:7px;
+
+}
+
+
+
+.container input{
+
+
+    width:100%;
+
+
+    padding:16px 18px;
+
+
+    border-radius:16px;
+
+
+    border:2px solid #e2e8f0;
+
+
+    background:#f8fafc;
+
+
+    color:#0f172a;
+
+
+    font-size:15px;
+
+
+    transition:.3s;
+
+
+    animation:
+
+    campoEntrada .5s ease backwards;
+
+}
+
+
+
+.container input::placeholder{
+
+    color:#94a3b8;
+
+}
+
+
+
+.container input:hover{
+
+    border-color:#93c5fd;
+
+    background:#fff;
+
+}
+
+
+
+.container input:focus{
+
+
+    outline:none;
+
+
+    background:white;
+
+
+    border-color:#2563eb;
+
+
+    box-shadow:
+
+
+    0 0 0 5px rgba(37,99,235,.15);
+
+
+    transform:translateY(-2px);
+
+}
+
+
+
+
+@keyframes campoEntrada{
+
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(-20px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+
+
+/* ==========================
+   BOTÃO PREMIUM
+========================== */
+
+
+.container button{
+
+
+    width:100%;
+
+
+    padding:16px;
+
+
+    border:none;
+
+
+    border-radius:16px;
+
+
+    margin-top:10px;
+
+
+    background:
+
+
+    linear-gradient(
+        135deg,
+        #1d4ed8,
+        #06b6d4,
+        #22c55e
+    );
+
+
+    color:white;
+
+
+    font-size:17px;
+
+
+    font-weight:700;
+
+
+    cursor:pointer;
+
+
+    position:relative;
+
+
+    overflow:hidden;
+
+
+    box-shadow:
+
+
+    0 15px 30px rgba(37,99,235,.35);
+
+
+    transition:.3s;
+
+
+    animation:
+
+    aparecerBotao .8s ease,
+
+    pulsarBotao 3s infinite;
+
+}
+
+
+
+.container button:hover{
+
+
+    transform:translateY(-4px);
+
+
+    box-shadow:
+
+
+    0 20px 40px rgba(37,99,235,.45);
+
+}
+
+
+
+.container button:active{
+
+    transform:translateY(1px);
+
+}
+
+
+
+.container button::after{
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+    top:0;
+
+
+    left:-100%;
+
+
+    width:50%;
+
+
+    height:100%;
+
+
+    background:
+
+
+    linear-gradient(
+
+        90deg,
+
+        transparent,
+
+        rgba(255,255,255,.45),
+
+        transparent
+
+    );
+
+
+    transition:.5s;
+
+}
+
+
+
+.container button:hover::after{
+
+    left:120%;
+
+}
+
+
+
+@keyframes pulsarBotao{
+
+
+    0%,100%{
+
+        box-shadow:
+
+        0 15px 30px rgba(37,99,235,.35);
+
+    }
+
+
+    50%{
+
+        box-shadow:
+
+        0 15px 45px rgba(56,189,248,.55);
+
+    }
+
+}
+
+
+
+@keyframes aparecerBotao{
+
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+/* ==========================
+   LINK SUPORTE
+========================== */
+
+
+.forgot-password{
+
+
+    display:inline-block;
+
+
+    margin-top:22px;
+
+
+    font-size:13px;
+
+
+    color:#64748b;
+
+
+    text-decoration:none;
+
+
+    transition:.3s;
+
+}
+
+
+
+.forgot-password:hover{
+
+
+    color:#2563eb;
+
+
+}
+
+
+
+/* ==========================
+   RESPONSIVO
+========================== */
+
+
+@media(max-width:600px){
+
+
+    body{
+
+        padding:20px;
+
+    }
+
+
+    .container{
+
+        padding:30px 25px;
+
+    }
+
+
+    .container h2{
+
+        font-size:24px;
+
+    }
+
+}
+
+/* ==========================
+   LOGO PREMIUM
+========================== */
+
+.container img{
+
+    max-width:110px;
+
+    margin-bottom:20px;
+
+
+    filter:
+
+    drop-shadow(
+        0 10px 15px rgba(15,23,42,.15)
+    );
+
+
+    animation:
+
+    logoEntrada .8s ease;
+
+}
+
+
+
+@keyframes logoEntrada{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.8);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+
+
+/* ==========================
+   SUBTÍTULO
+========================== */
+
+.container p{
+
+    color:#64748b;
+
+    font-size:14px;
+
+    margin-bottom:30px;
+
+    line-height:1.5;
+
+}
+
+
+
+/* ==========================
+   GRUPO DE CAMPOS
+========================== */
+
+.container input{
+
+    background:
+
+    linear-gradient(
+        145deg,
+        #f8fafc,
+        #ffffff
+    );
+
+
+}
+
+
+
+/* ==========================
+   ÍNDICE DE SEGURANÇA
+========================== */
+
+
+.container::after{
+
+    content:
+
+    "🔒 Ambiente seguro • Sistema Hospitalar";
+
+
+    display:block;
+
+
+    margin-top:25px;
+
+
+    font-size:12px;
+
+
+    color:#94a3b8;
+
+
+    text-align:center;
+
+
+}
+
+
+
+/* ==========================
+   BOTÃO LOGIN
+========================== */
+
+
+.container button{
+
+
+    background:
+
+
+    linear-gradient(
+        135deg,
+        #2563eb,
+        #06b6d4
+    );
+
+
+    letter-spacing:.3px;
+
+
+}
+
+
+
+.container button:hover{
+
+
+    background:
+
+
+    linear-gradient(
+        135deg,
+        #1d4ed8,
+        #0891b2
+    );
+
+
+}
+
+/* ==========================
+   FUNDO MAIS SOFISTICADO
+========================== */
+
+body{
+
+    background:
+
+    radial-gradient(
+        circle at top,
+        rgba(56,189,248,.35),
+        transparent 35%
+    ),
+
+    radial-gradient(
+        circle at bottom,
+        rgba(37,99,235,.35),
+        transparent 40%
+    ),
+
+    linear-gradient(
+        135deg,
+        #020617,
+        #1e3a8a,
+        #0ea5e9
+    );
+
+}
+
+
+
+/* ==========================
+   CARD PREMIUM
+========================== */
+
+
+.container{
+
+
+    position:relative;
+
+
+    overflow:hidden;
+
+
+    background:
+
+
+    linear-gradient(
+        145deg,
+        rgba(255,255,255,.97),
+        rgba(239,246,255,.90)
+    );
+
+
+    box-shadow:
+
+
+    0 35px 80px rgba(0,0,0,.25);
+
+
+}
+
+
+
+/* brilho no topo do card */
+
+.container::before{
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+    top:-120px;
+
+
+    left:50%;
+
+
+    transform:translateX(-50%);
+
+
+    width:250px;
+
+
+    height:250px;
+
+
+    background:
+
+    radial-gradient(
+        circle,
+        rgba(14,165,233,.25),
+        transparent 70%
+    );
+
+
+}
+
+
+
+/* ==========================
+   LOGO MAIS PREMIUM
+========================== */
+
+
+.container img{
+
+
+    position:relative;
+
+
+    z-index:1;
+
+
+    max-width:120px;
+
+
+    margin-bottom:22px;
+
+
+    animation:
+
+
+    logoEntrada .8s ease,
+
+    logoFlutuar 4s infinite ease-in-out;
+
+
+}
+
+
+
+@keyframes logoFlutuar{
+
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+
+    50%{
+
+        transform:translateY(-6px);
+
+    }
+
+}
+
+
+
+/* ==========================
+   TITULO
+========================== */
+
+
+.container h2{
+
+
+    position:relative;
+
+
+    z-index:1;
+
+
+    font-size:30px;
+
+
+    letter-spacing:-.5px;
+
+
+}
+
+
+
+/* ==========================
+   TEXTO DE APOIO
+========================== */
+
+
+.container p{
+
+
+    color:#64748b;
+
+
+    font-size:14px;
+
+
+    max-width:280px;
+
+
+    margin-left:auto;
+
+
+    margin-right:auto;
+
+
+}
+
+
+
+/* ==========================
+   INPUTS APP STYLE
+========================== */
+
+
+.container input{
+
+
+    height:54px;
+
+
+    border-radius:18px;
+
+
+    padding-left:20px;
+
+
+    box-shadow:
+
+
+    inset 0 2px 5px rgba(15,23,42,.03);
+
+
+}
+
+
+
+.container input:hover{
+
+
+    transform:translateY(-2px);
+
+
+}
+
+
+
+/* ==========================
+   BOTÃO MAIS MODERNO
+========================== */
+
+
+.container button{
+
+
+    height:56px;
+
+
+    border-radius:18px;
+
+
+    font-size:17px;
+
+
+    letter-spacing:.5px;
+
+
+    background:
+
+
+    linear-gradient(
+        135deg,
+        #2563eb,
+        #0891b2,
+        #22c55e
+    );
+
+
+}
+
+
+
+.container button:hover{
+
+
+    transform:
+
+
+    translateY(-5px)
+
+    scale(1.02);
+
+
+}
+
+
+
+/* ==========================
+   LINK
+========================== */
+
+
+.forgot-password{
+
+
+    margin-top:22px;
+
+
+    font-weight:600;
+
+
+}
+
+
+
+.forgot-password:hover{
+
+
+    color:#2563eb;
+
+
+}
+
+
+
+/* ==========================
+   INFORMAÇÃO DO SISTEMA
+========================== */
+
+
+.container::after{
+
+
+    content:
+
+
+    "🔐 Ambiente protegido  •  Hospital System v1.0";
+
+
+    display:block;
+
+
+    margin-top:28px;
+
+
+    padding-top:18px;
+
+
+    border-top:
+
+
+    1px solid #e2e8f0;
+
+
+    color:#94a3b8;
+
+
+    font-size:12px;
+
+
+}
+
+/* ==========================
+   ELEMENTOS NO FUNDO
+========================== */
+
+body{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+
+
+/* luzes suaves no fundo */
+
+body::before{
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+    width:500px;
+
+
+    height:500px;
+
+
+    top:-150px;
+
+
+    left:-150px;
+
+
+    background:
+
+
+    radial-gradient(
+        circle,
+        rgba(56,189,248,.35),
+        transparent 70%
+    );
+
+
+    border-radius:50%;
+
+
+    filter:blur(20px);
+
+
+}
+
+
+
+body::after{
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+    width:600px;
+
+
+    height:600px;
+
+
+    bottom:-250px;
+
+
+    right:-200px;
+
+
+    background:
+
+
+    radial-gradient(
+        circle,
+        rgba(37,99,235,.35),
+        transparent 70%
+    );
+
+
+    border-radius:50%;
+
+
+    filter:blur(30px);
+
+
+}
+
+
+
+/* ==========================
+   CRUZ MÉDICA DECORATIVA
+========================== */
+
+
+body .container::before{
+
+
+    content:"✚";
+
+
+    position:absolute;
+
+
+    right:25px;
+
+
+    top:20px;
+
+
+    font-size:90px;
+
+
+    font-weight:900;
+
+
+    color:
+
+
+    rgba(37,99,235,.06);
+
+
+    z-index:0;
+
+
+}
+
+
+
+/* mantém conteúdo acima */
+
+.container > *{
+
+
+    position:relative;
+
+
+    z-index:1;
+
+
+}
+
+/* ==========================
+   MENU HOSPITALAR SUPERIOR
+========================== */
+
+
+.menu-hospital{
+
+
+    position:fixed;
+
+
+    top:25px;
+
+
+    left:50%;
+
+
+    transform:translateX(-50%);
+
+
+    display:flex;
+
+
+    gap:12px;
+
+
+    padding:10px;
+
+
+    background:
+
+
+    rgba(255,255,255,.85);
+
+
+    backdrop-filter:blur(15px);
+
+
+    border-radius:25px;
+
+
+    box-shadow:
+
+
+    0 15px 35px rgba(15,23,42,.15);
+
+
+    z-index:10;
+
+
+}
+
+
+
+/* BOTÕES */
+
+
+.menu-item{
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    gap:8px;
+
+
+    padding:12px 22px;
+
+
+    border-radius:18px;
+
+
+    text-decoration:none;
+
+
+    color:#475569;
+
+
+    font-weight:700;
+
+
+    font-size:14px;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+/* PASSAR O MOUSE */
+
+
+.menu-item:hover{
+
+
+    background:#eff6ff;
+
+
+    color:#2563eb;
+
+
+    transform:translateY(-3px);
+
+
+}
+
+
+
+/* TELA ATUAL */
+
+
+.menu-item.ativo{
+
+
+    background:
+
+
+    linear-gradient(
+        135deg,
+        #2563eb,
+        #06b6d4
+    );
+
+
+    color:white;
+
+
+    box-shadow:
+
+
+    0 10px 25px rgba(37,99,235,.35);
+
+
+}
+
+
+
+/* efeito pressionado */
+
+
+.menu-item.ativo:active{
+
+
+    transform:scale(.95);
+
+
+}
+
+
+
+/* RESPONSIVO */
+
+
+@media(max-width:600px){
+
+
+    .menu-hospital{
+
+
+        width:90%;
+
+
+        justify-content:center;
+
+
+    }
+
+
+    .menu-item span{
+
+
+        display:none;
+
+
+    }
+
+
+    .menu-item{
+
+
+        padding:12px 16px;
+
+
+    }
+
+
+}
+
+/* ==========================
+   FUNDO PADRÃO HOSPITALAR
+========================== */
+
+body{
+
+    font-family:'Inter', system-ui, sans-serif;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+
+
+    background:
+
+    radial-gradient(
+        circle at top left,
+        rgba(56,189,248,.35),
+        transparent 35%
+    ),
+
+    radial-gradient(
+        circle at bottom right,
+        rgba(37,99,235,.35),
+        transparent 35%
+    ),
+
+    linear-gradient(
+        135deg,
+        #0f172a,
+        #1e3a8a,
+        #0ea5e9
+    );
+
+}

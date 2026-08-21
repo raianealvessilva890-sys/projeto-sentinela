@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head><link rel="stylesheet" href="css/style4.css"></head>
+
+<script>
+
+const paginaAtual = window.location.pathname.split("/").pop();
+
+
+document.querySelectorAll(".menu-item").forEach(item => {
+
+    const link = item.getAttribute("href");
+
+
+    if(link === paginaAtual){
+
+        item.classList.add("ativo");
+
+    }
+
+});
+
+</script>
+
+<body>
+
+ <nav class="menu-hospital">
+
+    <a href="atendimento.html" class="menu-item">
+        🧾
+        <span>Atendimento</span>
+    </a>
+
+    <a href="triagem.html" class="menu-item">
+        🏥
+        <span>Triagem</span>
+    </a>
+
+    <a href="medico.html" class="menu-item">
+        🩺
+        <span>Médico</span>
+    </a>
+
+</nav>
+<div class="container">
+<h2>Atendimento</h2>
+
+<input id="nome" placeholder="Nome">
+<input id="cpf" placeholder="CPF">
+
+<select id="tipo">
+  <option>Convenio</option>
+  <option>Particular</option>
+</select>
+
+<input type="file" id="foto">
+
+<button onclick="cadastrar()">Cadastrar</button>
+</div>
+
+<script>
+function cadastrar(){
+
+ fetch("http://localhost:3000/atendimento",{
+
+  method:"POST",
+
+  headers:{
+    "Content-Type":"application/json"
+  },
+
+  body: JSON.stringify({
+
+    nome: nome.value,
+
+    cpf: cpf.value,
+
+    tipo: tipo.value
+
+  })
+
+ })
+
+ .then(r => r.json())
+
+ .then(()=>{
+
+    alert("Paciente enviado para triagem");
+ })
+
+
+<script>
+function cadastrar() {
+    fetch("http://localhost:3000/atendimento", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+            nome: nome.value,
+            cpf: cpf.value,
+            tipo: tipo.value
+        })
+    })
+    .then(r => r.json())
+    .then(() => {
+        alert("Paciente enviado para triagem");
+        window.location.href = "triagem.html";
+    })
+    .catch(err => {
+        console.error(err);
+        alert("Erro ao cadastrar paciente.");
+    });
+}
+}
+ </script>
+
+
+</body>
+</html>
