@@ -146,6 +146,7 @@ app.get("/medicacoes", (req, res) => {
 });
 
 // START
+const PORT = process.sev.PORT || 3000;
 app.listen(3000, () => {
   console.log("🏥 Hospital Pro rodando em http://localhost:3000");
-});
+});)
