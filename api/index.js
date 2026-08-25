@@ -145,6 +145,13 @@ app.get("/medicacoes", (req, res) => {
   res.json(db.consultas);
 });
 
+// TESTE DO SERVIDOR
+app.get("/teste", (req, res) => {
+  res.json({
+    mensagem: "Servidor funcionando!"
+  });
+});
+
 // START
 const PORT = process.env.PORT || 3000;
 
